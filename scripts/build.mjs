@@ -16,7 +16,7 @@ await mkdir('dist/data',{recursive:true});
 const reviewData=['products.json','image-manifest.json','iphone-pricing.json','owner-image-manifest.json'];
 for(const name of await readdir('dist/data'))if(reviewData.includes(name)||name.includes('studio')||name.includes('research'))await unlink('dist/data/'+name);
 try{for(const name of await readdir('dist/images/studio'))await unlink('dist/images/studio/'+name);}catch(error){if(error.code!=='ENOENT')throw error;}
-const images = JSON.parse(await readFile('data/image-manifest.json','utf8')).filter(r=>r.local_path&&r.permission_status==='approved'&&r.quality_status==='approved');
+const images = JSON.parse(await readFile('data/image-manifest.json','utf8')).filter(r=>r.local_path&&r.permission_status==='approved'&&['approved','owner_confirmed_resolution_limited'].includes(r.quality_status));
 const assets = new Set();
 for (const image of images) {
   if (!/^images\/products\/[\w.-]+\.(webp|avif|png|jpe?g)$/.test(image.local_path)) throw new Error('Invalid approved product image path');

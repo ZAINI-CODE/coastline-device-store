@@ -1,6 +1,6 @@
 {
-  "status": "draft_pending_owner_price_and_stock",
-  "publishable": false,
+  "status": "owner_confirmed_pending_live_database_and_frontend_publish",
+  "publishable": true,
   "product": {
     "name": "iFeiFan 4-Slice Stainless Steel Digital Toaster",
     "brand": "iFeiFan",
@@ -8,9 +8,9 @@
     "proposed_category": "Kitchen Appliances",
     "market": "USA",
     "currency": "USD",
-    "owner_supplied_price_usd": 299.99,
-    "final_selling_price_confirmed": false,
-    "available_stock": null,
+    "owner_supplied_price_usd": 299.90,
+    "final_selling_price_confirmed": true,
+    "available_stock": 10,
     "sku": null,
     "description": "Upgrade your breakfast experience with this premium 4-Slice Digital Toaster, designed for convenience, performance, and modern kitchens. Featuring four extra-wide slots, this toaster accommodates bagels, thick bread, muffins, and more. Its stainless steel and black design adds a modern touch to your kitchen.",
     "key_features": [
@@ -36,8 +36,9 @@
       "width_px": 375,
       "height_px": 347,
       "owner_commercial_permission_confirmed": true,
-      "storefront_approved": false,
-      "note": "Low-resolution intake reference; confirm that it is sufficiently clear for the product gallery or obtain a higher-resolution original before storefront publication."
+      "storefront_approved": true,
+      "source_resolution": "375 × 347; shown at source resolution without artificial upscaling.",
+      "note": "Owner-confirmed supplied product image; replace with a higher-resolution original when available."
     },
     "review_data": [],
     "source_metadata_excluded_from_storefront": [
@@ -46,13 +47,11 @@
     ]
   },
   "owner_confirmation_required": [
-    "Actual sellable stock quantity.",
-    "Final customer selling price. The owner supplied $299.99, but it remains unconfirmed as the final selling price because an online offer for the iFeiFan 4-slice toaster was found at a much lower price.",
     "Whether the supplied dimensions should be labelled in a specific length/width/height order."
   ],
   "implementation_notes": [
-    "Do not publish or activate until the final price, stock, product identity, and image readiness are confirmed.",
+    "Do not publish until the reviewed database migration has been applied and the site deployment has completed.",
     "Do not use internet image candidates as storefront assets; only use owner-authorized exact-model images.",
-    "The existing catalogue importer currently permits six approved categories and a fixed 15-unit allocation per model. Adding Kitchen Appliances requires a reviewed, additive update to that workflow; do not bypass the existing inventory or purchase-readiness checks."
+    "This product is added via a narrowly scoped direct migration with owner-confirmed quantity 10; do not route it through the legacy fixed-15-unit draft importer."
   ]
 }

@@ -5,5 +5,5 @@
   "currency": "USD", "email": null, "supportEmail": "support@coastlinedevice.com", "phone": null,
   "hours": null, "domain": "https://coastlinedevice.com", "newsletterUrl": null,
   "policiesApproved": true, "googleEnabled": true, "appleEnabled": false,
-  "categories": ["Apple iPhones", "Apple Products and Headphones", "Gaming Consoles", "Gaming PCs"]
+  "categories": ["Apple iPhones", "Apple Products and Headphones", "Gaming Consoles", "Gaming PCs", "Kitchen Appliances"]
 }

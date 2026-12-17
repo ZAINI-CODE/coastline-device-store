@@ -1799,5 +1799,18 @@
     "permission_status": "approved",
     "quality_status": "approved",
     "permission_basis": "owner_confirmed"
+  },
+  {
+    "product_id": "ifeifan-4-slice-toaster",
+    "product_name": "iFeiFan 4-Slice Stainless Steel Digital Toaster",
+    "local_path": "images/products/ifeifan-4-slice-toaster.png",
+    "width_variants": [],
+    "source_sha256": "d5ef4b9279167166951a6fb3f4fbd13155bd30ee74bd09ea6954dac02ef6d90f",
+    "source_width": 375,
+    "source_height": 347,
+    "image_kind": "owner_supplied_product_asset",
+    "permission_status": "approved",
+    "quality_status": "owner_confirmed_resolution_limited",
+    "permission_basis": "owner_confirmed"
   }
 ]
