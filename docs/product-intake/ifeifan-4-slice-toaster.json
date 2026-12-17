@@ -1,0 +1,58 @@
+{
+  "status": "draft_pending_owner_price_and_stock",
+  "publishable": false,
+  "product": {
+    "name": "iFeiFan 4-Slice Stainless Steel Digital Toaster",
+    "brand": "iFeiFan",
+    "manufacturer_model": null,
+    "proposed_category": "Kitchen Appliances",
+    "market": "USA",
+    "currency": "USD",
+    "owner_supplied_price_usd": 299.99,
+    "final_selling_price_confirmed": false,
+    "available_stock": null,
+    "sku": null,
+    "description": "Upgrade your breakfast experience with this premium 4-Slice Digital Toaster, designed for convenience, performance, and modern kitchens. Featuring four extra-wide slots, this toaster accommodates bagels, thick bread, muffins, and more. Its stainless steel and black design adds a modern touch to your kitchen.",
+    "key_features": [
+      "Four extra-wide slots for toasting four slices simultaneously.",
+      "Six adjustable browning levels.",
+      "Defrost function for frozen bread.",
+      "Reheat function to warm toast without additional browning.",
+      "Cancel button for easy operation.",
+      "Automatic shut-off and overheat protection.",
+      "Cool-touch outer surface for safer handling.",
+      "Removable crumb tray for easy cleaning.",
+      "Convenient power cord storage."
+    ],
+    "specifications": {
+      "Color": "Stainless Steel + Black",
+      "Material": "Stainless Steel",
+      "Dimensions": "10.31 × 7.44 × 11.38 inches",
+      "Capacity": "4 slices",
+      "Suitable for": "Bread, Bagels, Muffins, Waffles"
+    },
+    "image": {
+      "owner_supplied_path": "docs/product-intake/ifeifan-4-slice-toaster-owner-reference.png",
+      "width_px": 375,
+      "height_px": 347,
+      "owner_commercial_permission_confirmed": true,
+      "storefront_approved": false,
+      "note": "Low-resolution intake reference; confirm that it is sufficiently clear for the product gallery or obtain a higher-resolution original before storefront publication."
+    },
+    "review_data": [],
+    "source_metadata_excluded_from_storefront": [
+      "The supplied text contains the unrelated store label TWWENZE; this product is being prepared for Coastline Device Co.",
+      "The supplied 'Self-funded at $10' review disclosure is not customer-review data and must not be shown or used to create reviews."
+    ]
+  },
+  "owner_confirmation_required": [
+    "Actual sellable stock quantity.",
+    "Final customer selling price. The owner supplied $299.99, but it remains unconfirmed as the final selling price because an online offer for the iFeiFan 4-slice toaster was found at a much lower price.",
+    "Whether the supplied dimensions should be labelled in a specific length/width/height order."
+  ],
+  "implementation_notes": [
+    "Do not publish or activate until the final price, stock, product identity, and image readiness are confirmed.",
+    "Do not use internet image candidates as storefront assets; only use owner-authorized exact-model images.",
+    "The existing catalogue importer currently permits six approved categories and a fixed 15-unit allocation per model. Adding Kitchen Appliances requires a reviewed, additive update to that workflow; do not bypass the existing inventory or purchase-readiness checks."
+  ]
+}
